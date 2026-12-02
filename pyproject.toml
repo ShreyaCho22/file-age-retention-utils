@@ -1,6 +1,6 @@
 [project]
 name = "file-age-retention-utils"
-version = "0.1.0"
+version = "0.1.1"
 description = "Remove files older than a set age, with dry-run and per-file reporting."
 requires-python = ">=3.10"
 dependencies = []
